@@ -1,0 +1,25 @@
+{
+  "name": "jsproject-2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "build": "npx tailwindcss -i ./public/styles.css -o ./public/dist/styles.css",
+    "watch": "npx tailwindcss -i ./public/styles.css -o ./public/dist/styles.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "express": "^4.19.2",
+    "express-fileupload": "^1.5.1",
+    "fs-extra": "^11.2.0",
+    "multer": "^1.4.5-lts.1"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.41",
+    "tailwindcss": "^3.4.10"
+  }
+}
